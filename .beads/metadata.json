@@ -1,7 +1,0 @@
-{
-  "database": "dolt",
-  "backend": "dolt",
-  "dolt_mode": "server",
-  "dolt_database": "superbeads",
-  "project_id": "508a7686-2ee5-4fb9-b5e0-08864133580c"
-}

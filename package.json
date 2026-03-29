@@ -1,0 +1,19 @@
+{
+  "name": "superbeads",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Thin compatibility layer for Beads + Superpowers workflows in OpenCode.",
+  "main": "src/plugin.js",
+  "exports": {
+    ".": "./src/plugin.js"
+  },
+  "files": [
+    "src",
+    "skills",
+    "README.md"
+  ],
+  "dependencies": {
+    "@opencode-ai/plugin": "1.3.0"
+  }
+}
